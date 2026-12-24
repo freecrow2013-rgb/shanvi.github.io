@@ -1,0 +1,223 @@
+@font-face{font-family:G;src:url(golos.ttf)}
+@font-face{font-family:C;src:url(serif.ttf)}
+@font-face{font-family:C;font-style:italic;src:url(italic.ttf)}
+*{box-sizing:border-box}
+:root{--wine:#802337;--bg:#faf7f1;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:#322526;font:16px G,sans-serif}
+a,button{color:inherit;text-decoration:none;cursor:pointer}
+button{border:none;background:none;padding:0;font:inherit}
+header,footer,.brand,nav,.controls,.controls div,.btn,.order,small{display:flex;align-items:center}
+header,footer{padding:0 6%;height:90px;justify-content:space-between}
+.brand{font:40px C;color:var(--wine);letter-spacing:-2px;gap:7px}
+.brand img{width:48px}
+nav{gap:3vw;font-size:15px}
+nav a:hover,#contact a:hover{text-decoration:underline;text-underline-offset:6px}
+.order,.btn{border-radius:40px;gap:22px;font-size:15px;padding:0 24px;height:48px;width:max-content;border:1px solid var(--wine);color:var(--wine)}
+span{font:22px Arial}
+.hero,#about,#contact,.grid{display:grid;grid-template-columns:1fr 1fr}
+.hero{background:#f2ebe3}
+.copy{align-self:center;padding:5vw 3vw 5vw 6vw}
+small{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--wine);gap:14px}
+small:before,em{content:'';width:42px;height:1px;background:currentColor}
+h1,h2{font:normal 8vw/.91 C;letter-spacing:-.05em;margin:2.5vw 0}
+i{color:var(--wine)}
+p{line-height:1.6;max-width:43ch;color:#5c5050;font-size:clamp(16px,1.3vw,21px)}
+.btn{background:var(--wine);color:white;height:56px;padding:0 28px;margin-top:34px}
+.btn:hover,.order:hover{background:#581828;color:white}
+.slide{position:relative;min-height: min(48vw,780px)}
+.slide img,.controls{position:absolute;width:100%;height:100%;object-fit:cover}
+.controls{bottom:0;padding:0 7% 6%;align-items:end;height:28%;color:white;background:linear-gradient(transparent,#18040999);gap:12px}
+.controls div{margin-right:auto;gap:13px;font-size:14px;height:48px}
+b{font:26px C}
+.controls button,dialog button{width:48px;height:48px;border-radius:50%;border:1px solid #fffc;font:24px Arial}
+.controls button:hover,dialog button{background:var(--bg);color:var(--wine)}
+section:not(.hero){padding:6vw}
+h2{font-size:clamp(46px,5vw,95px);margin:22px 0 38px}
+.grid{gap:3vw 2vw}
+.grid button,dialog{font:clamp(25px,2.4vw,48px) C;text-align:left}
+.grid img{display:block;width:100%;aspect-ratio:1.28;object-fit:cover;margin-bottom:12px}
+.grid button:hover{color:var(--wine);text-decoration:underline}
+#about{background:#efe8de;align-items:center}
+#about img{width:52%;margin:auto}
+#about p{max-width:55ch}
+#contact a{display:block;width:fit-content;margin:10px 0;font-size:20px}
+label{display:block;margin-bottom:20px}
+input,textarea{display:block;width:100%;background:none;border:none;border-bottom:1px solid #917775;font:inherit;padding:12px 0;resize:vertical;border-radius:0}
+form p{font-size:14px}
+footer{background:var(--wine);color:white;gap:21px}
+footer a:first-of-type{margin-left:auto}
+footer svg{fill:white;width:27px}
+dialog{border:none;background:var(--bg);padding:12px;color:var(--wine)}
+dialog img{width:min(77vh,80vw);display:block;margin-bottom:8px}
+dialog button{position:absolute;right:20px;top:20px}
+dialog::backdrop{background:#231015cc}
+@media(max-width:800px){
+header{height:auto;flex-wrap:wrap;padding:14px 5%}
+nav{order:3;justify-content:space-between;width:100%;margin-top:15px;font-size:clamp(12px,3.4vw,16px);gap:0}
+.brand{font-size:30px;gap:3px}.brand img{width:34px}
+.order{font-size:12px;padding:0 10px;gap:5px;height:36px}
+.hero,#about,#contact{grid-template-columns:100%}
+.copy,section:not(.hero){padding:44px 6%}
+h1{font-size:min(17vw,106px);margin:25px 0}
+small{font-size:10px;letter-spacing:1.4px}small:before{width:24px}
+.slide{min-height:93vw}
+.grid{gap:24px 12px}.grid button{font-size:21px;align-self:start}
+.grid img{aspect-ratio:.83}
+#about img{width:95px;margin:0 auto 30px}
+form{margin-top:32px}
+footer{font-size:13px;gap:12px}
+}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+
+/* Motion and botanical details */
+:root{--ease:cubic-bezier(.2,.72,.24,1);--bg:#fcf9f4;--wine:#802338}
+header{height:clamp(78px,6.6vw,104px);border-bottom:1px solid #6124311c}
+.brand img{transition:transform 1s var(--ease)}
+.brand:hover img{transform:rotate(90deg)}
+nav a{position:relative;padding:10px 0}
+nav a:hover{text-decoration:none}
+nav a:after{content:'';position:absolute;inset:auto 0 3px;height:1px;background:var(--wine);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+nav a:hover:after,nav a:focus-visible:after{transform:scaleX(1)}
+.btn,.order,.controls button,dialog button,footer a{transition:color .35s,background .35s,transform .4s var(--ease)}
+.btn:hover,.order:hover,footer a:hover{transform:translateY(-3px)}
+.btn span,.order span{transition:translate .4s var(--ease)}
+.btn:hover span{translate:0 3px}.order:hover span{translate:3px -3px}
+.hero{background:#f5efe7;position:relative;isolation:isolate}
+.hero:before{content:'';position:absolute;z-index:-1;bottom:0;right:50%;width:17vw;height:20vw;background:url(lily.svg) center bottom/contain no-repeat;opacity:.24;transform-origin:90% 100%;animation:bloom 2s var(--ease)}
+.copy small,.copy h1,.copy p,.copy a,.controls{animation:rise .95s var(--ease) backwards}
+.copy h1{animation-delay:.1s}.copy p{animation-delay:.21s;max-width:min(35vw,41ch);text-wrap:pretty}
+.copy a{animation-delay:.32s}.controls{animation-delay:.4s}
+.slide{overflow:hidden;min-height:clamp(515px,47vw,850px);touch-action:pan-y pinch-zoom}
+#photo{animation:arrive 2s var(--ease)}
+.ghost{animation:fade .74s var(--ease) forwards;pointer-events:none}
+.controls{height:32%;background:linear-gradient(transparent,#17090caa)}
+.controls em{height:2px;width:90px;background:#ffffff59}
+.controls em:before{content:'';display:block;width:25%;background:white;height:100%;transform:translateX(var(--pos,0%));transition:transform .65s var(--ease)}
+.controls button{backdrop-filter:blur(8px);background:#ffffff10}
+.controls button:hover{background:#fff}
+.grid{gap:4vw 5vw;max-width:1380px;margin:auto}
+.grid button{position:relative;align-self:start}
+.grid figure{margin:0 0 18px;overflow:hidden;background:#e6d9cd}
+.grid img{margin:0;aspect-ratio:1.12;transition:transform 1.15s var(--ease)}
+.grid button:hover{text-decoration:none}
+.grid button:hover img,.grid button:focus-visible img{transform:scale(1.055)}
+.grid figure:after{content:'↗';position:absolute;right:20px;top:20px;border-radius:50%;background:var(--bg);color:var(--wine);font:24px/48px Arial;width:48px;text-align:center;opacity:0;transform:translateY(12px);transition:.4s var(--ease)}
+.grid button:is(:hover,:focus-visible) figure:after{transform:none;opacity:1}
+.grid button:nth-child(even){transition-delay:.09s}
+strong{font-weight:400}
+.reveal{transition:opacity .85s var(--ease),transform 1s var(--ease)}
+.waiting:not(:focus-within){opacity:0;transform:translateY(30px)}
+#about{background:#efe5d9}
+#about img{width:74%;max-width:470px;mix-blend-mode:multiply;margin-left:4%;opacity:.85}
+#about img.waiting{opacity:0;transform:rotate(-6deg) translateY(28px)}
+#about h2{max-width:12ch;line-height:1}
+#contact{align-items:center}
+#contact>div{padding-right:3vw}
+#contact aside{display:flex;align-items:center;gap:18px;margin-top:30px}
+#contact aside a,#code a,.choose{font:15px G;color:var(--wine);text-decoration:underline;text-underline-offset:5px}
+#contact aside a{margin:9px 0 0}
+#enlarge img{display:block;border-radius:5px;box-shadow:0 3px 24px #4d232610;transition:transform .45s var(--ease);image-rendering:pixelated}
+#enlarge:hover img{transform:scale(1.06)}
+form{padding:clamp(24px,3vw,60px);background:#f5efe7}
+input,textarea{transition:border-color .3s,box-shadow .3s}
+input:focus,textarea:focus{outline:none;border-color:var(--wine);box-shadow:0 1px var(--wine)}
+form p{margin-bottom:0}
+html:has(dialog[open]){overflow:hidden}
+dialog{padding:0 0 18px;max-height:92dvh;max-width:92vw;overflow-x:hidden}
+dialog[open]{animation:rise .45s var(--ease)}
+dialog::backdrop{backdrop-filter:blur(7px);animation:veil .4s}
+dialog img{width:min(65vh,90vw);aspect-ratio:1;object-fit:cover;margin:0}
+dialog .close{z-index:1;top:12px;right:12px;width:40px;height:40px}
+.bar{display:flex;align-items:center;gap:6px;padding:16px 16px 4px;position:relative;background:var(--bg)}
+.bar strong{font-size:clamp(21px,4.7vw,32px);margin-right:auto;line-height:1}
+.bar button{border:1px solid #80233866;width:40px;height:40px;flex-shrink:0}
+dialog button:hover{background:var(--wine);color:white}
+.choose{display:inline-block;margin:8px 16px}
+#code{background:white;text-align:center;padding:44px 12px 24px}
+#code img{width:min(410px,74vw,60vh);image-rendering:pixelated}
+#code a{display:block;margin:6px auto}
+#code .close{background:#f6eee7;color:var(--wine)}
+@keyframes rise{from{opacity:0;transform:translateY(25px)}}
+@keyframes bloom{from{opacity:0;transform:rotate(8deg) scale(.93)}}
+@keyframes arrive{from{transform:scale(1.085)}}
+@keyframes fade{to{opacity:0}}
+@keyframes veil{from{background:transparent}}
+@media(min-width:801px) and (max-width:1060px){
+  header{padding:0 4%}nav{gap:2vw;font-size:14px}.order{padding:0 16px;gap:10px}
+  .hero:before{width:14vw}.copy p{max-width:38vw}
+}
+@media(max-width:800px){
+  header{height:auto;padding:14px 5% 7px}
+  nav{margin-top:5px}
+  .copy p{max-width:38ch}
+  .hero:before{right:0;bottom:min(93vw,640px);width:22vw;height:26vw}
+  .slide{min-height:min(93vw,640px)}
+  .grid{gap:24px 12px}.grid figure{margin-bottom:10px}
+  .grid img{aspect-ratio:.86}
+  .grid figure:after{display:none}
+  #about img{width:35%;margin:0 auto 24px}
+  #contact>div{padding:0}
+  #contact aside{gap:12px}
+  #enlarge img{width:105px;height:105px}
+  form .btn{font-size:14px;padding:0 14px;gap:10px;max-width:100%}
+  form{padding:22px 16px}
+  .controls em{width:55px}
+}
+@media(max-width:360px){.hero:before{display:none}.controls{gap:8px}.controls div{gap:8px}}
+@media(prefers-reduced-motion:reduce),print{
+  *,*:before,*:after,dialog::backdrop{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .waiting,#about img.waiting{opacity:1!important;transform:none!important}
+  .ghost{display:none}
+}
+.grid button,.hero>*,#contact>*,#about>*{min-width:0}
+.grid button{overflow-wrap:anywhere}
+#contact a{max-width:100%;overflow-wrap:anywhere}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.slide:focus-visible{outline-color:white;outline-offset:-5px}
+@media(max-width:800px){.hero:before{display:none}.copy{position:relative;isolation:isolate}.copy:after{content:'';position:absolute;z-index:-1;background:url(lily.svg) center bottom/contain no-repeat;opacity:.24;bottom:0;right:0;width:22vw;height:26vw}}
+@media(max-width:360px){.copy:after{display:none}}
+
+/* Collection typography and fine rules */
+:root{--wine:#712235;--bg:#fcf9f3}
+body{color:#30211e}
+.hero{background:linear-gradient(112deg,#faf6ee,#efe5d7)}
+.brand{font-size:clamp(35px,3.3vw,60px)}
+.brand img{width:1.15em}
+h1{font-size:8.45vw;letter-spacing:-.055em;line-height:.89}
+h1 i{letter-spacing:-.062em}
+.copy small{font-size:clamp(10px,.8vw,15px);letter-spacing:.15em}
+small:before{background:#a67b4c}
+.copy p{line-height:1.68;color:#584742;max-width:min(32vw,39ch)}
+.hero:before{opacity:.19;width:15vw;height:18vw}
+.btn{box-shadow:0 6px 15px #4720200c}
+#works{padding-inline:8%}
+#works h2{margin-bottom:4vw}
+.grid button{border-bottom:1px solid #a48b705e;padding-bottom:22px}
+.grid button:after{content:attr(data-flowers);display:block;text-transform:uppercase;font:11px/1.6 G;letter-spacing:.15em;margin-top:8px;color:#785b4e}
+.grid strong{display:flex;align-items:center;justify-content:space-between;letter-spacing:-.025em}
+.grid strong:after{content:'↗';font:22px Arial;color:var(--wine);transition:transform .4s var(--ease)}
+.grid button:hover strong:after{transform:translate(3px,-3px)}
+.grid figure:after{content:'+';font-weight:300}
+#about{background:#f2eade;border-block:1px solid #bca88c45}
+#about img{opacity:.71}
+#contact form{background:transparent;border-top:1px solid #a78970;border-bottom:1px solid #a78970;padding-inline:0}
+footer{background:#4b1824}
+@media(min-width:801px){
+  .grid button:nth-child(even){margin-top:5vw;margin-bottom:-5vw}
+  #works{padding-bottom:11vw}
+  #contact{grid-template-columns:52% 48%}
+  #contact form{padding:42px 2vw}
+  .slide{min-height:clamp(540px,48vw,910px)}
+}
+@media(max-width:800px){
+  .brand{font-size:30px}
+  .copy small{font-size:clamp(9px,2.4vw,12px);letter-spacing:.105em;gap:8px}
+  h1{font-size:min(18vw,112px)}
+  .copy p{max-width:37ch}
+  #works{padding-inline:6%}
+  #works h2{margin-bottom:30px}
+  .grid strong:after{display:none}
+  .grid button:after{font-size:9px;letter-spacing:.07em}
+  .grid button{padding-bottom:14px}
+  .grid figure{margin-bottom:14px}
+}

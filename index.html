@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Студия флористики «Альстра» в Санкт-Петербурге. Сезонные букеты, портфолио и подбор цветов для вашей встречи."><meta name="theme-color" content="#faf7f1"><link rel="preload" href="italic.ttf" as="font" type="font/ttf" crossorigin><title>Альстра — авторская флористика в Санкт-Петербурге</title><link rel="icon" href="flower.svg"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body id="home"><header><a class="brand" href="#home"><img src="flower.svg" alt="">Альстра</a>
+<nav><a href="#home">Главная</a><a href="#works">Портфолио</a><a href="#about">О студии</a><a href="#contact">Контакты</a></nav>
+<a class="order" href="#contact">Заказать букет <span>↗</span></a></header>
+<main><section class="hero">
+<div class="copy"><small>Студия флористики · Санкт-Петербург</small>
+<h1>Цветы с<br><i>характером</i></h1>
+<p>Авторские букеты из сезонных цветов для важных встреч, тихих признаний и любимых людей.</p>
+<a class="btn" href="#works">Смотреть работы <span>↘</span></a></div>
+<div class="slide" role="region" aria-label="Коллекция букетов" tabindex="0"><img id="photo" fetchpriority="high" src="cover.webp" alt="Бордовые пионы и кремовые ранункулюсы в лучах вечернего солнца"><div class="controls"><div aria-live="polite"><b id="num">01</b> <em></em> 05</div><button aria-label="Предыдущий букет">←</button><button aria-label="Следующий букет">→</button></div></div></section>
+<section id="works"><small>Портфолио</small><h2>Избранные <i>работы</i></h2><div class="grid">
+<button data-flowers="Розы · Ранункулюсы"><figure><img src="1.webp" alt="Абрикосовые розы и ранункулюсы"></figure><strong>Персиковый свет</strong></button>
+<button data-flowers="Георгины · Космея"><figure><img src="2.webp" alt="Тёмные георгины и розовая космея"></figure><strong>Вишнёвый сад</strong></button>
+<button data-flowers="Каллы"><figure><img src="3.webp" alt="Белые каллы с зелёными листьями"></figure><strong>Чистая линия</strong></button>
+<button data-flowers="Альстромерии"><figure><img src="0.webp" alt="Белые и красные альстромерии"></figure><strong>Штрихи кармина</strong></button>
+</div></section>
+<section id="about"><img src="lily.svg" alt=""><div><small>О студии</small><h2>Как рождается <i>букет</i></h2><p>«Альстра» началась с одного цветка. Если подойти к альстромерии поближе, можно увидеть на лепестках тонкие чёрточки, словно следы кисти. Из этих деталей мы и собираем палитру будущего букета.</p><p>Расскажите, кому вы дарите цветы. Иногда достаточно одной подсказки — любимого оттенка платья или воспоминания о летнем саде. Мы предложим сезонные сорта, согласуем размер и покажем снимок готовой композиции перед встречей.</p></div></section>
+<section id="contact"><div><small>Контакты</small><h2>Обсудим <i>букет?</i></h2><p>Санкт-Петербург, аллея Альстромерий, 12<br>Ежедневно с 10:00 до 20:00</p><a href="tel:+70002461873">+7 (000) 246-18-73</a><a href="mailto:hello@alstra.example">hello@alstra.example</a>
+<aside><button id="enlarge" aria-label="Увеличить QR-код сайта"><img src="QR.png" alt="QR-код сайта Альстра" width="123" height="123"></button>
+<div>Открыть на телефоне<a href="QR.png" download="Alstra-QR.png">Скачать QR-код ↓</a></div></aside></div>
+<form><label>Имя<input name="person" autocomplete="name" required pattern=".*\S.*" maxlength="80"></label><label>Email<input name="email" type="email" autocomplete="email" required maxlength="120"></label><label>Сообщение<textarea name="message" rows="3" required maxlength="700" placeholder="Повод, дата и пожелания"></textarea></label><button class="btn">Подготовить письмо <span>↗</span></button><p role="status">Для отправки откроется ваша почтовая программа.</p></form></section></main>
+<footer>© Альстра, 2026<a href="https://vk.com/" aria-label="ВКонтакте"><svg viewBox="0 0 24 24"><path d="M1 5h4c.4 5 2 7 4 8V5h4v5c2-1 4-3 5-5h4c-1 3-3 6-5 7 2 1 5 4 6 7h-5c-1-2-3-4-5-5v5C5 19 2 14 1 5"/></svg></a><a href="https://t.me/" aria-label="Telegram"><svg viewBox="0 0 24 24"><path d="M2 11 21 3q2-1 1 3l-3 14q0 2-3 0l-6-4q-1-1 1-2l7-7-11 7-5-1q-2-1 0-2"/></svg></a><a href="#home">Наверх ↑</a></footer>
+<dialog id="viewer" aria-labelledby="caption"><button class="close" aria-label="Закрыть">×</button>
+<img alt=""><div class="bar"><strong id="caption"></strong><button aria-label="Назад">←</button><button aria-label="Вперёд">→</button></div>
+<a class="choose" href="#contact">Обсудить этот букет ↗</a></dialog>
+<dialog id="code" aria-label="QR-код сайта"><button class="close" aria-label="Закрыть">×</button><img src="QR.png" alt="QR-код сайта Альстра"><a href="QR.png" download="Alstra-QR.png">Скачать QR-код ↓</a></dialog></body></html>

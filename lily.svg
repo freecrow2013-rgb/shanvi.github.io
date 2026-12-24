@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 500" fill="none" stroke="#812638" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<g id="petal">
+<path d="M0 0C-8-52-54-78-47-126Q-45-148-27-157C-19-163-14-175-5-172Q6-170 24-164C60-151 54-102 33-74Q9-42 0 0Z"/>
+<path stroke-width=".8" d="M0 0Q-4-109-24-145M0-10Q-4-64 4-148M-7-40Q-31-91-34-125M7-38Q40-99 31-134M13-57Q22-87 20-142M-11-67Q-11-118-18-132M-21-76Q-35-103-40-122"/>
+<path stroke-width="2.8" d="M-21-100l3 9m-12-24 4 9m14-20 1 11m4 10 2 7m-2 17 2 9m22-23-2 11m-2 8-2 9m2-48-2 10m18-10-4 9m-36 48-2-8"/>
+</g>
+<g id="flower">
+<use href="#petal" transform="rotate(-45) scale(.85 .93)"/><use href="#petal" transform="rotate(74) scale(1.13 .86)"/><use href="#petal" transform="rotate(194) scale(1 .82)"/>
+<g fill="#faf7f1"><use href="#petal" transform="rotate(15) scale(.72 1.06)"/><use href="#petal" transform="rotate(134) scale(.81 .83)"/><use href="#petal" transform="rotate(254) scale(.76 .96)"/></g>
+<path d="M0 0Q-4-57-52-76M0 0Q-25-49-75-44M0 0Q-3-50-31-92M0 0Q-43-32-82-23"/>
+<g fill="#812638"><ellipse cx="-52" cy="-76" rx="6" ry="2"/><ellipse cx="-75" cy="-44" rx="5" ry="2"/><ellipse cx="-31" cy="-92" rx="6" ry="2"/><ellipse cx="-82" cy="-23" rx="5" ry="2"/></g></g></defs>
+<path d="M369 510Q178 374 181 177M359 510Q176 375 177 177M285 427Q259 360 330 292M294 434Q261 366 330 292M278 417Q247 341 42 326Q116 386 242 396M52 329Q215 376 263 400M319 462Q266 365 411 275Q388 328 386 365T319 462M320 452Q322 382 401 286"/>
+<use href="#flower" transform="translate(178 182) rotate(-16)"/>
+<use href="#flower" transform="translate(320 287) scale(-.61 .61) rotate(37)"/>
+</svg>
